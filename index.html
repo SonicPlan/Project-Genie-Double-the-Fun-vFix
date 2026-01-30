@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Project Genie: Double the Fun — vFix</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+
+<header class="topbar">
+  <span class="logo">✨ Project Genie <small>vFix</small></span>
+  <div class="top-actions">
+    <button id="btnText">💬</button>
+  </div>
+</header>
+
+<main id="screen-voice" class="screen active">
+  <div class="genie-container">
+    <div id="genie" class="genie">
+      <div class="eyes">
+        <span class="eye"></span>
+        <span class="eye"></span>
+      </div>
+      <div class="mouth"></div>
+    </div>
+    <p id="genieStatus">Ready ✨</p>
+  </div>
+
+  <div class="chat">
+    <p class="genie-msg" id="genieText">
+      Hi! I’m Genie 🧞‍♂️ Tap the mic and talk to me, or use the buttons below!
+    </p>
+    <p class="user-msg" id="userText"></p>
+  </div>
+
+  <div class="suggestions">
+    <button onclick="goGames()">Play a game 🎮</button>
+    <button onclick="learn()">Learn something 🧠</button>
+  </div>
+
+  <button id="micBtn">🎙️ Tap to Talk</button>
+</main>
+
+<main id="screen-games" class="screen">
+  <h2>🎮 Games</h2>
+  <button onclick="startAbsurdica()">📘 Encyclopedia Absurdica</button>
+  <button onclick="startDinos()">🦖 All About Dinosaurs</button>
+  <button onclick="backHome()">⬅ Back</button>
+</main>
+
+<main id="screen-end" class="screen">
+  <h2 class="storybook">End of Demo</h2>
+  <button onclick="resetDemo()">Replay Demo</button>
+</main>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
